@@ -18,11 +18,11 @@ git checkout -b nanoAOD cms-nanoAOD/master
 git clone https://github.com/cms-nanoAOD/nanoAOD-tools.git PhysicsTools/NanoAODTools
 
 # compile it
-scram build
+scram b -j8
 ```
 
 Then install addons
 ```
-git clone https://github.com/jhgoh/KATino -n
-cd KATino
+git clone https://github.com/jhgoh/AnalysisKeg
+scram b -j8
 ```
